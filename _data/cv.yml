@@ -11,11 +11,17 @@
 - title: Experience
   type: time_table
   contents:
+    - title: Postdoctoral researcher
+      institution: Department of Information Technology, Ghent University
+      year: 2027 -
+      description:
+        - Postdoctoral researcher at the Photonics Research Group. Research focus in chiral nanophotonics.
+        
     - title: Predoctoral researcher
       institution: Department of Applied Physics, University of Cantabria
       year: 2023 - 2026
       description:
-        - PhD Student in the UC Optics Group. Reserching in chiral nanophotonics and optical forces.
+        - PhD Student in the UC Optics Group. Research focus in chiral nanophotonics and optical forces.
 
 - title: Education
   type: time_table

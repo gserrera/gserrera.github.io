@@ -82,7 +82,7 @@ ninja.data = [{
         title: 'LinkedIn',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.linkedin.com/in/guillermo-serrera-pardueles-0677b4354", "_blank");
+          window.open("https://www.linkedin.com/in/gserrera", "_blank");
         },
       },{
         id: 'social-orcid',

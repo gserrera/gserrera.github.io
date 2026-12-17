@@ -2,17 +2,16 @@
 layout: about
 title: About
 permalink: /
-subtitle: <a href="https://grupos.unican.es/optica/index.html" target="_blank">Group of Optics</a>, Department of Applied Physics, <a href="https://www.unican.es" target="_blank">University of Cantabria</a>
-
+subtitle: <a href="https://www.photonics.intec.ugent.be/" target="_blank">Photonics Research Group</a>, Department of Information Technology, <a href="https://www.ugent.be/en/" target="_blank">Ghent University</a>
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Faculty of Sciences 3033</p>
-    <p>Avenida Los Castros 48</p>
-    <p>39005, Santander, Cantabria</p>
-    </p>Spain</p>
+    <p>iGent building, office 130.008</p>
+    <p>Technologiepark-Zwijnaarde 126</p>
+    <p>9052 Ghent</p>
+    </p>Belgium</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -36,7 +35,7 @@ events:
 
 <p>Welcome to my website!</p>
 
-<p>I am Guillermo Serrera, PhD student in the <a href="https://grupos.unican.es/optica/index.html" target="_blank">Group of Optics</a> at the <a href="https://www.unican.es" target="_blank">University of Cantabria</a>. My work focuses on theoretical research on chiral nanophotonics and optical forces.</p>
+<p>I am Guillermo Serrera, a postdoctoral researcher in the <a href="https://nano-optics.be/" target="_blank">Nano-Optics lab</a> within the <a href="https://www.photonics.intec.ugent.be/" target="_blank">Photonics Research Group</a> at <a href="https://www.ugent.be/en/" target="_blank">Ghent University</a>. My work focuses on theoretical research on chiral nanophotonics and optical forces.</p>
 
 <p>On this site, you will find information about my research, publications and teaching activities.</p>
 

@@ -35,7 +35,7 @@ events:
 
 <p>Welcome to my website!</p>
 
-<p>I am Guillermo Serrera, a postdoctoral researcher in the <a href="https://nano-optics.be/" target="_blank">Nano-Optics lab</a> within the <a href="https://www.photonics.intec.ugent.be/" target="_blank">Photonics Research Group</a> at <a href="https://www.ugent.be/en/" target="_blank">Ghent University</a>. My work focuses on theoretical research on chiral nanophotonics and optical forces.</p>
+<p>I am Guillermo Serrera, a postdoctoral researcher in the <a href="https://nano-optics.be/" target="_blank">Nano-Optics lab</a> within the <a href="https://www.photonics.intec.ugent.be/" target="_blank">Photonics Research Group</a> at <a href="https://www.ugent.be/en/" target="_blank">Ghent University</a>. My research focuses on chiral nanophotonics and optical forces.</p>
 
 <p>On this site, you will find information about my research, publications and teaching activities.</p>
 

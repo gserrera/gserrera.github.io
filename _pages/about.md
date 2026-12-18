@@ -8,7 +8,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>iGent building, office 130.008</p>
+    <p>iGent Tower, office 130.008</p>
     <p>Technologiepark-Zwijnaarde 126</p>
     <p>9052 Ghent</p>
     </p>Belgium</p>
